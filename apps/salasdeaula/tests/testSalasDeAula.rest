@@ -1,0 +1,39 @@
+### GET /  (health)
+GET http://localhost:40000/ HTTP/1.1
+content-type: application/json
+
+
+### GET ALL salas não removidas
+GET http://localhost:40000/salas HTTP/1.1
+content-type: application/json
+
+
+### GET sala por ID
+GET http://localhost:40000/salas/1 HTTP/1.1
+content-type: application/json
+
+
+### INSERT sala
+POST http://localhost:40000/salas HTTP/1.1
+content-type: application/json
+
+{
+  "descricao": "Sala 101",
+  "localizacao": "Bloco C - 2º andar",
+  "capacidade": 40
+}
+
+
+### UPDATE sala
+PUT http://localhost:40000/salas/1 HTTP/1.1
+content-type: application/json
+
+{
+  "descricao": "Sala 101 (Reformada)",
+  "capacidade": 42
+}
+
+
+### DELETE (soft) sala
+DELETE http://localhost:40000/salas/3 HTTP/1.1
+content-type: application/json
